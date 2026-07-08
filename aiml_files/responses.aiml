@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1" encoding="UTF-8">
+  <category>
+    <pattern>CLASSIFY *</pattern>
+    <template>
+      I can't run the classifier from here in this AIML demo, but you can: run `python main.py sample "<star>"` in your terminal.
+      For example: python main.py sample "ph=4.5,turbidity=60,bacteria=yes"
+    </template>
+  </category>
+
+  <category>
+    <pattern>HOW CAN I SAVE SAMPLES</pattern>
+    <template>In interactive mode type 'save <path>'. Example: save data/my_samples.csv</template>
+  </category>
+
+</aiml>

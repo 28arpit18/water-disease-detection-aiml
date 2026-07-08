@@ -1,0 +1,13 @@
+Sample output (example run of 'python main.py classify-csv data/example_samples.csv'):
+
+1: WaterSample(ph=7.2, turbidity=2.0, bacteria=False, temperature_c=22.5) => SAFE
+ - Meets simple safety thresholds.
+2: WaterSample(ph=4.5, turbidity=60.0, bacteria=True, temperature_c=28.1) => CONTAMINATED
+   - pH out of safe range (6.5-8.5): 4.5
+   - Turbidity too high (>5 NTU): 60.0
+   - Bacteria present
+3: WaterSample(ph=8.9, turbidity=12.4, bacteria=False, temperature_c=24.0) => CONTAMINATED
+   - pH out of safe range (6.5-8.5): 8.9
+   - Turbidity too high (>5 NTU): 12.4
+4: WaterSample(ph=6.8, turbidity=1.1, bacteria=False, temperature_c=19.2) => SAFE
+ - Meets simple safety thresholds.

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1" encoding="UTF-8">
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hello! I can help with water quality checks. Ask me how to provide a sample or say 'classify ph=7,turbidity=2,bacteria=no'.</template>
+  </category>
+
+  <category>
+    <pattern>HOW TO TEST WATER</pattern>
+    <template>Water can be tested for pH, turbidity, bacteria, and chemicals. For this demo, provide values like ph=7.2,turbidity=2,bacteria=no.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS TURBIDITY</pattern>
+    <template>Turbidity measures cloudiness. Lower is better; above 5 NTU is often considered high for drinking water.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS PH</pattern>
+    <template>pH measures acidity/alkalinity. Safe drinking water generally has pH between 6.5 and 8.5.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>You're welcome! If you have sample values, I can explain how they'd be classified by the demo tool.</template>
+  </category>
+
+</aiml>
