@@ -1,0 +1,9 @@
+# Python Dependencies for Water Disease Detection Project
+
+# AIML - Artificial Intelligence Markup Language
+aiml==0.9.2
+
+# Python 3.7+ (standard library - no installation needed)
+# random - for generating random water samples
+# csv - for reading/writing data files
+# json - for data handling
