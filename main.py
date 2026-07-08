@@ -174,6 +174,11 @@ def load_aiml_bot(aiml_dir: str = "aiml_files", brain_file: str = "bot_brain.brn
 # ---------------------- Interactive modes ----------------------
 
 def chat_loop(kernel) -> None:
+    """AIML chat loop that also intercepts classification requests.
+
+    If the user message contains 'ph=' or starts with 'classify', we'll try to parse a sample
+    and run the classifier directly without sending to the AIML kernel.
+    """
     print("Starting AIML chat. Type 'quit' to exit.")
     while True:
         try:
@@ -184,8 +189,49 @@ def chat_loop(kernel) -> None:
             continue
         if user.lower() in ("quit", "exit"):
             break
-        response = kernel.respond(user)
-        print("Bot:", response)
+
+        # Intercept classification requests like:
+        # - classify ph=7.2,turbidity=2,bacteria=no
+        # - ph=7.2,turbidity=2,bacteria=no
+        text = user.strip()
+        # Determine sample spec: if user starts with 'classify', strip that prefix
+        spec = None
+        if text.lower().startswith("classify "):
+            spec = text[len("classify "):].strip()
+        elif "ph=" in text.lower() or "turbidity=" in text.lower():
+            spec = text
+
+        if spec:
+            # try to parse spec
+            try:
+                kv = dict(part.split("=", 1) for part in spec.split(",") if "=" in part)
+                ph = float(kv.get("ph"))
+                turbidity = float(kv.get("turbidity"))
+                bacteria = kv.get("bacteria", "no").strip().lower() in ("yes", "y", "true", "1")
+                temp = None
+                if kv.get("temperature"):
+                    temp = float(kv.get("temperature"))
+                s = WaterSample(ph=ph, turbidity=turbidity, bacteria=bacteria, temperature_c=temp)
+                label, reasons = classify_sample(s)
+                print("Bot:", f"{label}")
+                if reasons:
+                    for r in reasons:
+                        print(" -", r)
+                else:
+                    print(" - Meets simple safety thresholds.")
+            except Exception:
+                print("Bot: Could not parse sample. Use: ph=7.2,turbidity=2,bacteria=no")
+            continue
+
+        # Otherwise, pass to AIML kernel
+        try:
+            response = kernel.respond(user)
+        except Exception:
+            response = None
+        if response:
+            print("Bot:", response)
+        else:
+            print("Bot: (no AIML response) Try 'classify ph=7.2,turbidity=2,bacteria=no' or install AIML and add .aiml files.")
 
 
 def interactive_sample_mode() -> None:
