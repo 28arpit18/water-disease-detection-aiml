@@ -1,0 +1,116 @@
+# SAMPLE OUTPUT EXAMPLES
+# Water Disease Detection System Results
+
+## EXAMPLE 1: SAFE WATER SAMPLE
+
+======================================================================
+     WATER DISEASE DETECTION SYSTEM - AIML + PYTHON
+======================================================================
+
+Choose an option:
+1. Analyze Random Water Sample (For Testing)
+2. Analyze Custom Water Sample (Manual Input)
+3. View Safety Standards
+4. View Disease Database
+5. Exit
+======================================================================
+
+Enter your choice (1-5): 1
+
+Generating random water sample...
+
+----------------------------------------------------------------------
+WATER SAMPLE DATA:
+----------------------------------------------------------------------
+  pH: 7.2
+  Turbidity: 2.5
+  Bacteria Count: 0
+  Temperature: 22.5
+  Chemical Contamination: False
+  Timestamp: 2024-01-15 14:30:45.123456
+
+Analyzing water sample...
+
+----------------------------------------------------------------------
+ANALYSIS RESULTS:
+----------------------------------------------------------------------
+✓ Good news! This water sample is safe for drinking.
+All parameters are within WHO safety standards.
+You can use this water for drinking and cooking.
+
+
+
+## EXAMPLE 2: CONTAMINATED WATER SAMPLE
+
+======================================================================
+     WATER DISEASE DETECTION SYSTEM - AIML + PYTHON
+======================================================================
+
+Enter your choice (1-5): 1
+
+Generating random water sample...
+
+----------------------------------------------------------------------
+WATER SAMPLE DATA:
+----------------------------------------------------------------------
+  pH: 3.2
+  Turbidity: 65.4
+  Bacteria Count: 8500
+  Temperature: 38.5
+  Chemical Contamination: True
+  Timestamp: 2024-01-15 14:35:12.987654
+
+Analyzing water sample...
+
+----------------------------------------------------------------------
+ANALYSIS RESULTS:
+----------------------------------------------------------------------
+⚠ WARNING! This water is CRITICAL - DO NOT DRINK.
+
+Issues detected:
+  • pH 3.2 is out of safe range (6.5-8.5)
+  • Turbidity 65.4 NTU exceeds safe limit (5 NTU)
+  • Bacteria count 8500 CFU/ml exceeds safe limit (0 CFU/ml)
+  • Chemical contamination detected!
+  • Temperature 38.5°C is outside safe range (10-35°C)
+
+Potential health risks:
+  • CHOLERA
+  • TYPHOID
+  • DYSENTERY
+  • CHEMICAL_CONTAMINATION
+
+Recommendations:
+  ⚠ DO NOT DRINK THIS WATER WITHOUT TREATMENT
+  → Add alkaline substances to increase pH
+  → Filter water using sand/charcoal filter
+  → BOIL water for at least 10 minutes
+  → Use water purifier or add chlorine (0.5-1.0 mg/L)
+  → Use activated charcoal filter for chemical removal
+  → Consider water softening treatment
+
+
+
+## EXAMPLE 3: CUSTOM USER INPUT
+
+======================================================================
+     WATER DISEASE DETECTION SYSTEM - AIML + PYTHON
+======================================================================
+
+Enter your choice (1-5): 2
+
+----------------------------------------------------------------------
+ENTER WATER SAMPLE PARAMETERS
+----------------------------------------------------------------------
+Enter pH level (0-14): 7.5
+Enter Turbidity in NTU (0-100): 2
+Enter Bacteria count in CFU/ml (0-10000): 0
+Enter Temperature in °C (0-50): 25
+Is water chemically contaminated? (yes/no): no
+
+----------------------------------------------------------------------
+ANALYSIS RESULTS:
+----------------------------------------------------------------------
+✓ Good news! This water sample is safe for drinking.
+All parameters are within WHO safety standards.
+You can use this water for drinking and cooking.

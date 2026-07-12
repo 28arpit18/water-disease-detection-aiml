@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+
+<!-- WATER DISEASES AIML KNOWLEDGE BASE -->
+<!-- This file contains patterns for water disease detection -->
+
+<category>
+  <pattern>HELLO</pattern>
+  <template>Hello! Welcome to Water Disease Detection System. How can I help you today?</template>
+</category>
+
+<category>
+  <pattern>WHAT IS CHOLERA</pattern>
+  <template>Cholera is a serious water-borne disease caused by bacteria. It causes severe diarrhea and dehydration. Treatment: Boil water, use water purifier, add chlorine.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS TYPHOID</pattern>
+  <template>Typhoid is transmitted through contaminated water. Symptoms include fever, headache, and abdominal pain. Treatment: Boil water, use chlorine, take antibiotics.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS DYSENTERY</pattern>
+  <template>Dysentery causes bloody diarrhea and severe cramps. It occurs in highly contaminated water with high bacteria and low pH. Treatment: Boil water immediately and use water purifier.</template>
+</category>
+
+<category>
+  <pattern>IS MY WATER SAFE</pattern>
+  <template>To determine if your water is safe, I need to analyze its parameters. Please provide: pH level, turbidity, bacteria count, temperature, and chemical contamination status.</template>
+</category>
+
+<category>
+  <pattern>HOW TO TREAT WATER</pattern>
+  <template>Common water treatment methods: 1) Boiling for 10 minutes, 2) Using water purifiers, 3) Adding chlorine (0.5-1.0 mg/L), 4) Filtration with sand/charcoal, 5) UV treatment, 6) pH adjustment.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS pH</pattern>
+  <template>pH is a measure of how acidic or alkaline water is. Scale: 0-7 (acidic), 7 (neutral), 7-14 (alkaline). Safe drinking water pH: 6.5-8.5.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS TURBIDITY</pattern>
+  <template>Turbidity measures how cloudy or murky water is. It indicates suspended particles and bacteria. Safe limit: 0-5 NTU (Nephelometric Turbidity Unit). Higher turbidity = higher contamination risk.</template>
+</category>
+
+<category>
+  <pattern>BACTERIA IN WATER</pattern>
+  <template>Bacteria in water causes serious diseases. Safe limit: 0 CFU/ml (Colony Forming Units). Any bacteria count above zero indicates potential health risk. Treatment: Boiling or chemical disinfection.</template>
+</category>
+
+<category>
+  <pattern>WATER TEMPERATURE</pattern>
+  <template>Safe water temperature: 10-35°C. Very high temperatures (above 35°C) can promote bacterial growth. Very low temperatures (below 10°C) might indicate problem conditions.</template>
+</category>
+
+<category>
+  <pattern>CHEMICAL CONTAMINATION</pattern>
+  <template>Chemical contamination includes iron, lead, pesticides, and heavy metals. Signs: Orange/brown water, metallic taste, unusual odor. Treatment: Activated charcoal filters, water softening, pH adjustment.</template>
+</category>
+
+</aiml>
